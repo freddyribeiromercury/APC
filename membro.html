@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Ana Sofia Neves — Conselho Consultivo — APC</title>
-  <meta name="description" content="Ana Sofia Neves, membro do Conselho Consultivo da Associação Portuguesa de Criminologia. Professora Associada · Universidade da Maia." />
-  <link rel="icon" type="image/x-icon" href="../favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <title>Conselho Consultivo — APC</title>
+  <meta name="description" content="Conselho Consultivo da Associação Portuguesa de Criminologia — académicos e especialistas que apoiam a missão da APC." />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <meta name="theme-color" content="#111820" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -64,17 +64,6 @@
     .news-card { background: #fff; border: 1px solid #e8eff3; border-radius: 2px; overflow: hidden; transition: box-shadow 0.3s, transform 0.3s; }
     .news-card:hover { box-shadow: 0 12px 40px rgba(44,74,92,0.12); transform: translateY(-3px); }
     .news-card .card-tag { display: inline-block; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 8px; border-radius: 1px; }
-    .council-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
-    @media (min-width: 640px) { .council-grid { grid-template-columns: repeat(3, 1fr); } }
-    @media (min-width: 1024px) { .council-grid { grid-template-columns: repeat(5, 1fr); } }
-    .council-card { text-align: center; padding: 1.5rem 1rem 1.25rem; background: #fff; border: 1px solid #e8eff3; border-radius: 2px; transition: box-shadow 0.3s, transform 0.3s; }
-    a.council-card { display: block; color: inherit; text-decoration: none; }
-    a.council-card:focus-visible { outline: 2px solid #C0392B; outline-offset: 3px; }
-    .council-card:hover { box-shadow: 0 8px 30px rgba(44,74,92,0.1); transform: translateY(-3px); }
-    .council-photo { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; margin: 0 auto 12px; display: block; border: 3px solid #e8eff3; transition: border-color 0.3s; }
-    .council-card:hover .council-photo { border-color: #C0392B; }
-    .council-role { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #C0392B; margin-bottom: 4px; }
-    .council-name { font-family: 'Cormorant Garamond', serif; font-size: 0.95rem; font-weight: 600; color: #1a2a36; line-height: 1.3; }
     .lang-btn { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; padding: 4px 10px; border-radius: 1px; transition: all 0.2s; border: 1px solid rgba(255,255,255,0.3); color: rgba(255,255,255,0.7); }
     .lang-btn.active { background: #C0392B; border-color: #C0392B; color: #fff; }
     .footer-link { color: rgba(255,255,255,0.5); font-size: 0.8rem; transition: color 0.2s; }
@@ -113,12 +102,12 @@
   <button id="close-menu" class="absolute top-6 right-6 text-white" aria-label="Fechar menu">
     <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
   </button>
-  <a href="../index.html#sobre" class="mobile-nav-link" data-pt="Sobre a APC" data-en="About APC">Sobre a APC</a>
-  <a href="../inscricao.html" class="mobile-nav-link" data-pt="Ser Sócio" data-en="Membership">Ser Sócio</a>
-  <a href="../noticias.html" class="mobile-nav-link" data-pt="Notícias" data-en="News">Notícias</a>
-  <a href="../protocolos.html" class="mobile-nav-link" data-pt="Protocolos" data-en="Protocols">Protocolos</a>
-  <a href="../conselho.html" class="mobile-nav-link" data-pt="Conselho Consultivo" data-en="Advisory Board">Conselho Consultivo</a>
-  <a href="../index.html#contactos" class="mobile-nav-link" data-pt="Contacto" data-en="Contact">Contacto</a>
+  <a href="/index.html#sobre" class="mobile-nav-link" data-pt="Sobre a APC" data-en="About APC">Sobre a APC</a>
+  <a href="/inscricao.html" class="mobile-nav-link" data-pt="Ser Sócio" data-en="Membership">Ser Sócio</a>
+  <a href="/noticias.html" class="mobile-nav-link" data-pt="Notícias" data-en="News">Notícias</a>
+  <a href="/protocolos.html" class="mobile-nav-link" data-pt="Protocolos" data-en="Protocols">Protocolos</a>
+  <a href="/conselho.html" class="mobile-nav-link" data-pt="Conselho Consultivo" data-en="Advisory Board">Conselho Consultivo</a>
+  <a href="/index.html#contactos" class="mobile-nav-link" data-pt="Contacto" data-en="Contact">Contacto</a>
   <div class="flex gap-2 mt-4">
     <button onclick="setLang('pt')" class="lang-btn active" id="mob-pt">PT</button>
     <button onclick="setLang('en')" class="lang-btn" id="mob-en">EN</button>
@@ -126,16 +115,16 @@
 </div>
 <nav id="navbar" aria-label="Navegação principal">
   <div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-16 lg:h-18">
-    <a href="../index.html" class="flex-shrink-0">
-      <img src="../logotopo.png" alt="APC" class="h-9 lg:h-10 w-auto brightness-110" />
+    <a href="/index.html" class="flex-shrink-0">
+      <img src="/logotopo.png" alt="APC" class="h-9 lg:h-10 w-auto brightness-110" />
     </a>
     <div class="desktop-nav hidden md:flex items-center gap-5 lg:gap-7">
-      <a href="../index.html#sobre" class="nav-link" data-pt="Sobre a APC" data-en="About APC">Sobre a APC</a>
-      <a href="../inscricao.html" class="nav-link" data-pt="Ser Sócio" data-en="Membership">Ser Sócio</a>
-      <a href="../noticias.html" class="nav-link" data-pt="Notícias" data-en="News">Notícias</a>
-      <a href="../protocolos.html" class="nav-link" data-pt="Protocolos" data-en="Protocols">Protocolos</a>
-      <a href="../conselho.html" class="nav-link active" data-pt="Conselho Consultivo" data-en="Advisory Board">Conselho Consultivo</a>
-      <a href="../index.html#contactos" class="nav-link" data-pt="Contacto" data-en="Contact">Contacto</a>
+      <a href="/index.html#sobre" class="nav-link" data-pt="Sobre a APC" data-en="About APC">Sobre a APC</a>
+      <a href="/inscricao.html" class="nav-link" data-pt="Ser Sócio" data-en="Membership">Ser Sócio</a>
+      <a href="/noticias.html" class="nav-link" data-pt="Notícias" data-en="News">Notícias</a>
+      <a href="/protocolos.html" class="nav-link" data-pt="Protocolos" data-en="Protocols">Protocolos</a>
+      <a href="/conselho.html" class="nav-link active" data-pt="Conselho Consultivo" data-en="Advisory Board">Conselho Consultivo</a>
+      <a href="/index.html#contactos" class="nav-link" data-pt="Contacto" data-en="Contact">Contacto</a>
     </div>
     <div class="flex items-center gap-3">
       <div class="flex gap-1">
@@ -148,63 +137,22 @@
     </div>
   </div>
 </nav>
+<!-- Página de detalhe dos membros do Conselho Consultivo.
+     O vercel.json serve este ficheiro em /membros/<slug>.html; o conteúdo vem do Sanity. -->
 <main>
 <div style="background:#111820; padding:120px 0 56px; position:relative; overflow:hidden;">
   <div style="position:absolute; inset:0; background:linear-gradient(135deg,rgba(192,57,43,0.07) 0%,transparent 60%);"></div>
   <div class="max-w-7xl mx-auto px-6" style="position:relative; z-index:1;">
-    <a href="../conselho.html" class="membro-voltar">
+    <a href="/conselho.html" class="membro-voltar">
       <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
       <span data-pt="Conselho Consultivo" data-en="Advisory Board">Conselho Consultivo</span>
     </a>
-    <div class="membro-hero mt-8">
-      <img src="../Conselho/Ana_Sofia_Neves.jpg" alt="Ana Sofia Neves" class="membro-foto" width="132" height="132" />
-      <div>
-        <p class="section-label" style="color:#e57368">Professora Doutora</p>
-        <h1 class="section-title text-white mt-2">Ana Sofia Neves</h1>
-        <p class="membro-resumo">Professora Associada · Universidade da Maia</p>
-      </div>
-    </div>
+    <div class="membro-hero mt-8" id="membro-topo" style="min-height:132px"></div>
   </div>
 </div>
-<section style="background:#f8f9fb; padding:64px 0 80px;">
+<section style="background:#f8f9fb; padding:64px 0 80px; min-height:50vh;">
   <div class="max-w-7xl mx-auto px-6">
-    <div class="membro-grid">
-      <div>
-        <div class="membro-bio">
-          <p>Doutorada em Psicologia Social pela Universidade do Minho. É professora associada na Universidade da Maia, onde fundou e coordena o Centro Interdisciplinar de Estudos de Género e coordena o doutoramento em Estudos sobre Crime e Vitimação.</p>
-          <p>Investiga a violência doméstica e de género, incluindo a violência no namoro, a violência sexual contra as mulheres e a violência contra pessoas LGBTQIA+. Presidiu à Associação Plano i e foi perita nacional em estudos do Instituto Europeu para a Igualdade de Género.</p>
-        </div>
-        <h2 class="membro-h2" data-pt="Percurso" data-en="Career">Percurso</h2>
-        <dl class="membro-datas">
-          <div><dt>Desde 2024</dt><dd>Membro do grupo técnico-científico da Comissão para a Cidadania e a Igualdade de Género</dd></div>
-          <div><dt>Desde 2020</dt><dd>Professora associada, Universidade da Maia</dd></div>
-          <div><dt>Desde 2013</dt><dd>Investigadora do CIEG, ISCSP – Universidade de Lisboa</dd></div>
-          <div><dt>2015 – 2024</dt><dd>Presidente da Associação Plano i</dd></div>
-          <div><dt>2006 – 2020</dt><dd>Professora auxiliar, Instituto Universitário da Maia</dd></div>
-        </dl>
-        <h2 class="membro-h2" data-pt="Formação" data-en="Education">Formação</h2>
-        <dl class="membro-datas">
-          <div><dt>2005</dt><dd>Doutoramento em Psicologia Social, Universidade do Minho</dd></div>
-          <div><dt>1999</dt><dd>Licenciatura em Psicologia, Universidade do Minho</dd></div>
-        </dl>
-      </div>
-      <aside class="membro-aside">
-        <section>
-          <h2 data-pt="Áreas de trabalho" data-en="Areas of work">Áreas de trabalho</h2>
-          <ul>
-            <li>Violência de género</li>
-            <li>Violência no namoro</li>
-            <li>Estudos de género</li>
-          </ul>
-        </section>
-        <section>
-          <h2 data-pt="Saber mais" data-en="Find out more">Saber mais</h2>
-          <ul>
-            <li><a href="https://www.cienciavitae.pt/portal/F316-59A3-F991" target="_blank" rel="noopener">Currículo no Ciência Vitae</a></li>
-          </ul>
-        </section>
-      </aside>
-    </div>
+    <div class="membro-grid" id="membro-corpo"></div>
   </div>
 </section>
 </main>
@@ -212,7 +160,7 @@
   <div class="max-w-7xl mx-auto px-6">
     <div class="grid md:grid-cols-4 gap-10 mb-12">
       <div class="md:col-span-2">
-        <img src="../logotopo.png" alt="APC" class="h-10 w-auto mb-5 brightness-95" />
+        <img src="/logotopo.png" alt="APC" class="h-10 w-auto mb-5 brightness-95" />
         <p class="text-white/40 text-sm leading-relaxed max-w-xs"
            data-pt="&quot;Em prol da Criminologia, dos Criminólogos e da Justiça&quot; — Associação Portuguesa de Criminologia, fundada em 2011."
            data-en="&quot;In Support of Criminology, Criminologists and Justice&quot; — Portuguese Association of Criminology, founded in 2011.">
@@ -222,13 +170,13 @@
       <div>
         <p class="text-xs font-bold tracking-widest uppercase text-white/30 mb-4" data-pt="Navegação" data-en="Navigation">Navegação</p>
         <div class="space-y-2">
-          <a href="../index.html#sobre"     class="footer-link block" data-pt="Sobre a APC"         data-en="About APC">Sobre a APC</a>
-          <a href="../conselho.html"        class="footer-link block" data-pt="Conselho Consultivo" data-en="Advisory Board">Conselho Consultivo</a>
-          <a href="../noticias.html"        class="footer-link block" data-pt="Notícias"            data-en="News">Notícias</a>
-          <a href="../publicacoes.html"     class="footer-link block" data-pt="Publicações"         data-en="Publications">Publicações</a>
-          <a href="../eventos.html"         class="footer-link block" data-pt="Eventos"             data-en="Events">Eventos</a>
-          <a href="../inscricao.html"    class="footer-link block" data-pt="Ser Sócio"           data-en="Membership">Ser Sócio</a>
-          <a href="../index.html#contactos" class="footer-link block" data-pt="Contactos"           data-en="Contacts">Contactos</a>
+          <a href="/index.html#sobre"     class="footer-link block" data-pt="Sobre a APC"         data-en="About APC">Sobre a APC</a>
+          <a href="/conselho.html"        class="footer-link block" data-pt="Conselho Consultivo" data-en="Advisory Board">Conselho Consultivo</a>
+          <a href="/noticias.html"        class="footer-link block" data-pt="Notícias"            data-en="News">Notícias</a>
+          <a href="/publicacoes.html"     class="footer-link block" data-pt="Publicações"         data-en="Publications">Publicações</a>
+          <a href="/eventos.html"         class="footer-link block" data-pt="Eventos"             data-en="Events">Eventos</a>
+          <a href="/inscricao.html"    class="footer-link block" data-pt="Ser Sócio"           data-en="Membership">Ser Sócio</a>
+          <a href="/index.html#contactos" class="footer-link block" data-pt="Contactos"           data-en="Contacts">Contactos</a>
         </div>
       </div>
       <div>
@@ -281,6 +229,109 @@
       enBtn.classList.toggle('active', lang==='en');
     });
   }
+
+  // ── Sanity: Conselho Consultivo ──
+  async function sanityQuery(query, params = {}) {
+    const url = new URL('https://v8cpwm2k.api.sanity.io/v2021-10-04/data/query/production');
+    url.searchParams.set('query', query);
+    Object.entries(params).forEach(([k, v]) => url.searchParams.set('$' + k, JSON.stringify(v)));
+    const res = await fetch(url);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return (await res.json()).result;
+  }
+  // URL quadrado da foto, respeitando o recorte e o ponto de foco definidos no Sanity
+  function fotoUrl(foto, px) {
+    const m = foto?.asset?._ref?.match(/^image-(.+)-(\d+)x(\d+)-(\w+)$/);
+    if (!m) return null;
+    const [, id, w, h, ext] = m;
+    const { left = 0, right = 0, top = 0, bottom = 0 } = foto.crop || {};
+    const largura = 1 - left - right, altura = 1 - top - bottom;
+    const p = new URLSearchParams({ w: px, h: px, fit: 'crop', auto: 'format' });
+    if (foto.crop) p.set('rect', [left * w, top * h, largura * w, altura * h].map(Math.round).join(','));
+    if (foto.hotspot) {
+      p.set('crop', 'focalpoint');
+      p.set('fp-x', ((foto.hotspot.x - left) / largura).toFixed(3));
+      p.set('fp-y', ((foto.hotspot.y - top) / altura).toFixed(3));
+    }
+    return `https://cdn.sanity.io/images/v8cpwm2k/production/${id}-${w}x${h}.${ext}?${p}`;
+  }
+  function criar(tag, className, texto) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (texto) el.textContent = texto;
+    return el;
+  }
+  // Texto fixo nas duas línguas; o setLang() troca-o a partir dos atributos data-*
+  function bilingue(el, pt, en) {
+    el.dataset.pt = pt; el.dataset.en = en;
+    el.textContent = currentLang === 'en' ? en : pt;
+    return el;
+  }
+
+  function lista(classe, itens, fazer) {
+    const ul = criar('ul', classe);
+    itens.forEach(x => { const li = criar('li'); li.append(fazer(x)); ul.appendChild(li); });
+    return ul;
+  }
+  function datas(itens) {
+    const dl = criar('dl', 'membro-datas');
+    itens.forEach(x => { const d = criar('div'); d.append(criar('dt', '', x.data), criar('dd', '', x.descricao)); dl.appendChild(d); });
+    return dl;
+  }
+  function ligacao(l) {
+    const a = criar('a', '', l.texto);
+    if (/^https?:/i.test(l.url)) { a.href = l.url; a.target = '_blank'; a.rel = 'noopener'; }
+    return a;
+  }
+  function mostrarMembro(m) {
+    document.title = `${m.nome} — Conselho Consultivo — APC`;
+    document.querySelector('meta[name="description"]').content =
+      `${m.nome}, membro do Conselho Consultivo da Associação Portuguesa de Criminologia.${m.resumo ? ' ' + m.resumo + '.' : ''}`;
+
+    const img = criar('img', 'membro-foto');
+    img.src = fotoUrl(m.foto, 396) || '/logotopo.png'; img.alt = m.nome; img.width = 132; img.height = 132;
+    const texto = criar('div');
+    const titulo = criar('p', 'section-label', m.titulo); titulo.style.color = '#e57368';
+    texto.append(titulo, criar('h1', 'section-title text-white mt-2', m.nome));
+    if (m.resumo) texto.append(criar('p', 'membro-resumo', m.resumo));
+    document.getElementById('membro-topo').replaceChildren(img, texto);
+
+    const principal = criar('div'), bio = criar('div', 'membro-bio');
+    m.biografia.split(/\n\s*\n/).filter(p => p.trim()).forEach(p => bio.append(criar('p', '', p.trim())));
+    principal.append(bio);
+    const seccao = (pt, en, itens, fazer) => { if (itens?.length) principal.append(bilingue(criar('h2', 'membro-h2'), pt, en), fazer(itens)); };
+    seccao('Percurso', 'Career', m.percurso, datas);
+    seccao('Formação', 'Education', m.formacao, datas);
+    seccao('Distinções', 'Honours', m.distincoes, datas);
+    seccao('Publicações', 'Publications', m.publicacoes, l => lista('membro-obras', l, x => x));
+
+    const lado = criar('aside', 'membro-aside');
+    const bloco = (pt, en, itens, fazer) => { if (itens?.length) { const s = criar('section'); s.append(bilingue(criar('h2'), pt, en), lista('', itens, fazer)); lado.append(s); } };
+    bloco('Áreas de trabalho', 'Areas of work', m.areas, x => x);
+    bloco('Saber mais', 'Find out more', m.ligacoes, ligacao);
+    document.getElementById('membro-corpo').replaceChildren(principal, lado);
+  }
+  function mostrarAviso(tituloPt, tituloEn, pt, en) {
+    document.title = `${tituloPt} — APC`;
+    const robots = criar('meta'); robots.name = 'robots'; robots.content = 'noindex'; document.head.append(robots);
+    document.getElementById('membro-topo').replaceChildren(bilingue(criar('h1', 'section-title text-white'), tituloPt, tituloEn));
+    const p = bilingue(criar('p'), pt, en); p.style.color = '#4a6070';
+    document.getElementById('membro-corpo').replaceChildren(p);
+  }
+
+  (async () => {
+    const slug = decodeURIComponent(location.pathname.split('/').pop()).replace(/\.html$/, '');
+    try {
+      const m = await sanityQuery(`*[_type == "conselheiro" && ativo == true && slug.current == $slug && defined(biografia)][0] {
+        nome, titulo, foto, resumo, biografia, percurso, formacao, distincoes, publicacoes, areas, ligacoes
+      }`, { slug });
+      if (m) mostrarMembro(m);
+      else mostrarAviso('Página não encontrada', 'Page not found', 'Este membro não consta do Conselho Consultivo.', 'This person is not listed on the Advisory Board.');
+    } catch (e) {
+      console.error('Sanity membro fetch error:', e);
+      mostrarAviso('Página indisponível', 'Page unavailable', 'Não foi possível carregar esta página. Tente novamente mais tarde.', 'This page could not be loaded. Please try again later.');
+    }
+  })();
 </script>
 </body>
 </html>

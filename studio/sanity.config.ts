@@ -33,6 +33,14 @@ export default defineConfig({
             S.divider(),
             S.documentTypeListItem('noticia').title('Notícias'),
             S.documentTypeListItem('protocolo').title('Protocolos'),
+            S.listItem()
+              .title('Conselho Consultivo')
+              .schemaType('conselheiro')
+              .child(
+                S.documentTypeList('conselheiro')
+                  .title('Conselho Consultivo')
+                  .defaultOrdering([{ field: 'ordem', direction: 'asc' }])
+              ),
           ]),
     }),
     visionTool(),

@@ -7,5 +7,8 @@
   },
   "redirects": [
     { "source": "/webmail", "destination": "https://webmail.apcriminologia.com", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/membros/:slug.html", "destination": "/membro.html" }
   ]
 }
