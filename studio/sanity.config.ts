@@ -8,6 +8,14 @@ export default defineConfig({
   title: 'APC — Gestão de Sócios',
   projectId: 'v8cpwm2k',
   dataset: 'production',
+  document: {
+    // O dataset é público e só os IDs com ponto ficam escondidos. O formulário do
+    // site cria os sócios com "socio.<id>"; o Studio não consegue fazê-lo, por isso
+    // aqui não se criam nem duplicam sócios.
+    newDocumentOptions: (prev) => prev.filter((t) => t.templateId !== 'membro'),
+    actions: (prev, { schemaType }) =>
+      schemaType === 'membro' ? prev.filter((a) => a.action !== 'duplicate') : prev,
+  },
   plugins: [
     structureTool({
       structure: (S) =>

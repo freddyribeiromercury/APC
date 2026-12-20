@@ -1,3 +1,4 @@
+import crypto from 'crypto'
 import formidable from 'formidable'
 import fs from 'fs'
 import { sanity } from './lib/sanity.js'
@@ -26,15 +27,18 @@ export default async function handler(req, res) {
     const email = get('email')
     if (!nome || !email) return res.status(400).json({ error: 'Nome e email são obrigatórios' })
 
-    // Upload photo to Sanity
+    // Upload photo to Sanity. The asset record is publicly readable, so the
+    // original filename (often the person's name) must not be kept.
     const fotoBuffer = fs.readFileSync(fotoFile.filepath)
     const fotoAsset = await sanity.assets.upload('image', fotoBuffer, {
-      filename: fotoFile.originalFilename || 'foto.jpg',
+      filename: 'foto-socio',
       contentType: fotoFile.mimetype || 'image/jpeg',
     })
 
-    // Create member document
+    // Create member document. The dataset is public: only IDs containing a dot
+    // are hidden from unauthenticated reads, so the "socio." prefix is required.
     const doc = await sanity.create({
+      _id: `socio.${crypto.randomUUID()}`,
       _type: 'membro',
       nome,
       genero: get('genero'),
